@@ -258,7 +258,7 @@ body.menu-open .menu-toggle span:last-child {
 }
 
 .hero h1 {
-  font-size: clamp(62px, 12.8vw, 208px);
+  font-size: clamp(62px, 12.8vw, 196px);
   line-height: .82;
   letter-spacing: -.07em;
   font-weight: 800;
