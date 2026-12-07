@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>404 — Артемий Сафронов</title>
+  <meta name="description" content="Страница не найдена.">
+  <meta name="theme-color" content="#111110">
+  <link rel="icon" href="assets/avatar.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    document.documentElement.classList.add('js');
+    window.setTimeout(function () {
+      if (!window.__siteReady) document.documentElement.classList.remove('js');
+    }, 3000);
+  </script>
+</head>
+<body class="body-404" id="top">
+  <main class="error">
+    <div class="error-top">
+      <a href="index.html">Артемий Сафронов</a>
+      <span>404 / Ошибка</span>
+    </div>
+
+    <div class="error-main">
+      <div>
+        <p class="error-kicker">Страница не найдена</p>
+        <h1>404</h1>
+        <p class="error-text">Эта страница улетела за горизонт событий. Но у меня есть кое-что получше.</p>
+        <div class="error-actions">
+          <a class="btn primary" href="index.html">На главную</a>
+          <a class="btn" href="demo/black-hole.html" target="_blank" rel="noopener">Посмотреть чёрную дыру</a>
+        </div>
+      </div>
+
+      <figure class="hole-404">
+        <a href="demo/black-hole.html" target="_blank" rel="noopener" aria-label="Открыть демо чёрной дыры">
+          <canvas data-ascii-hole width="640" height="640" role="img" aria-label="ASCII-анимация чёрной дыры"></canvas>
+        </a>
+        <figcaption><span>Гаргантюа / demo</span><span>ASCII</span></figcaption>
+      </figure>
+    </div>
+
+    <div class="error-bottom">
+      <span>© 2026 Артемий Сафронов</span>
+      <a href="projects.html">Проекты →</a>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

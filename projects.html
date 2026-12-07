@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Проекты — Артемий Сафронов</title>
+  <meta name="description" content="Проекты Артемия Сафронова: Lumen, Monade OS, moon, Scol, Гаргантюа и лендинг мастерской обуви.">
+  <meta name="theme-color" content="#f4f1ea">
+  <link rel="icon" href="assets/avatar.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+  <link rel="canonical" href="https://monadei.github.io/projects.html">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:url" content="https://monadei.github.io/projects.html">
+  <meta property="og:title" content="Проекты — Артемий Сафронов">
+  <meta property="og:description" content="Шесть проектов: от музыкального плеера до чёрной дыры из ASCII-символов.">
+  <meta property="og:image" content="https://monadei.github.io/assets/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Проекты Артемия Сафронова">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <script>
+    document.documentElement.classList.add('js');
+    window.setTimeout(function () {
+      if (!window.__siteReady) document.documentElement.classList.remove('js');
+    }, 3000);
+  </script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">К содержанию</a>
+
+  <header class="site-head">
+    <div class="wrap">
+      <a class="brand" href="index.html" aria-label="Артемий Сафронов — на главную">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>Артемий Сафронов</span>
+      </a>
+
+      <nav class="nav" id="site-nav" aria-label="Основная навигация">
+        <a href="index.html#about">О себе</a>
+        <a href="projects.html" aria-current="page">Проекты</a>
+        <a href="index.html#contact">Контакты</a>
+        <a class="nav-gh" href="https://github.com/Monadei" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+        <a class="nav-mail" href="mailto:artemsafronov972@gmail.com">Почта</a>
+      </nav>
+
+      <button class="menu-toggle" type="button" data-menu-toggle aria-label="Открыть меню" aria-expanded="false" aria-controls="site-nav">
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero wrap">
+      <div class="hero-top">
+        <span>Портфолио · 2026</span>
+        <span>06 проектов</span>
+      </div>
+      <h1>Проекты</h1>
+      <p class="page-lede">От музыкального плеера до чёрной дыры из символов. Три из шести открываются в браузере, остальные — в GitHub и по запросу.</p>
+    </section>
+
+    <nav class="toc wrap" aria-label="Проекты на странице">
+      <a href="#lumen"><span>01 Lumen</span><span aria-hidden="true">↘</span></a>
+      <a href="#monade-os"><span>02 Monade OS</span><span aria-hidden="true">↘</span></a>
+      <a href="#moon"><span>03 moon</span><span aria-hidden="true">↘</span></a>
+      <a href="#scol"><span>04 Scol</span><span aria-hidden="true">↘</span></a>
+      <a href="#gargantua"><span>05 Гаргантюа</span><span aria-hidden="true">↘</span></a>
+      <a href="#remont"><span>06 Мастерская</span><span aria-hidden="true">↘</span></a>
+    </nav>
+
+    <article class="case wrap" id="lumen">
+      <header class="case-head reveal">
+        <span class="case-num">01</span>
+        <div>
+          <h2>Lumen</h2>
+          <p class="case-sub">Музыкальный плеер для Android, Windows и Linux</p>
+        </div>
+        <span class="case-year">2026</span>
+      </header>
+
+      <div class="case-body">
+        <div class="case-media reveal">
+          <div class="poster">
+            <div class="poster-top"><span>Lumen</span><span>1.7.1</span></div>
+            <img src="assets/lumen-logo.svg" alt="Логотип Lumen" width="730" height="484">
+            <div class="poster-bottom"><span>Android · Windows · Linux</span><span>Local music</span></div>
+          </div>
+          <div class="media-caption"><span>Lumen / логотип</span><span>SVG</span></div>
+        </div>
+
+        <div class="case-text reveal">
+          <p>Музыкальный плеер, который не просит аккаунт и не отправляет библиотеку в облако. Android-версия читает локальные файлы, показывает теги и тексты, умеет Hi-Res и эквалайзер. Интерфейс — Liquid Glass, но без потери читаемости.</p>
+          <p>Для Windows и Linux собраны установщики, portable-версии и пакеты. Android-часть открыта под GPL-3.0, релизы лежат на GitHub.</p>
+
+          <dl class="facts">
+            <div class="fact"><dt>Роль</dt><dd>Дизайн и разработка</dd></div>
+            <div class="fact"><dt>Стек</dt><dd>Kotlin, Jetpack Compose, JVM</dd></div>
+            <div class="fact"><dt>Платформы</dt><dd>Android 8.0+, Windows 10/11, Linux x86_64</dd></div>
+            <div class="fact"><dt>Лицензия</dt><dd>GPL-3.0 (Android)</dd></div>
+          </dl>
+
+          <div class="links">
+            <a class="btn primary" href="https://github.com/Monadei/lumen-music" target="_blank" rel="noopener">GitHub ↗</a>
+            <a class="btn" href="https://github.com/Monadei/lumen-music/releases" target="_blank" rel="noopener">Скачать ↓</a>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="case wrap" id="monade-os">
+      <header class="case-head reveal">
+        <span class="case-num">02</span>
+        <div>
+          <h2>Monade OS</h2>
+          <p class="case-sub">Сайт-руководство по Linux</p>
+        </div>
+        <span class="case-year">2026</span>
+      </header>
+
+      <div class="case-body">
+        <div class="case-media reveal">
+          <img src="assets/monade-os.webp" alt="Главная страница Monade OS" width="1600" height="850" loading="lazy">
+          <div class="media-caption"><span>Monade OS / главная</span><span>1440 × 1000</span></div>
+        </div>
+
+        <div class="case-text reveal">
+          <p>Сайт-руководство по Linux: больше 340 страниц, 171 дистрибутив, 93 гайда и 497 команд. От выбора ISO и записи флешки до systemd, сетей и SELinux.</p>
+          <p>Никаких фреймворков и сборщиков: HTML, CSS и JavaScript. Есть поиск, темы, офлайн-режим и PWA-манифест. Сайт живёт на GitHub Pages.</p>
+
+          <dl class="facts">
+            <div class="fact"><dt>Роль</dt><dd>Дизайн, тексты, разработка</dd></div>
+            <div class="fact"><dt>Стек</dt><dd>HTML, CSS, JavaScript</dd></div>
+            <div class="fact"><dt>Объём</dt><dd>340+ страниц</dd></div>
+            <div class="fact"><dt>Хостинг</dt><dd>GitHub Pages</dd></div>
+          </dl>
+
+          <div class="links">
+            <a class="btn primary" href="https://monadei.github.io/linux-guide/" target="_blank" rel="noopener">Открыть сайт ↗</a>
+            <a class="btn" href="https://github.com/Monadei/linux-guide" target="_blank" rel="noopener">GitHub ↗</a>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="case wrap" id="moon">
+      <header class="case-head reveal">
+        <span class="case-num">03</span>
+        <div>
+          <h2>moon</h2>
+          <p class="case-sub">Форум о Linux, играх, кино и технике</p>
+        </div>
+        <span class="case-year">2026</span>
+      </header>
+
+      <div class="case-body">
+        <div class="case-media reveal">
+          <img src="assets/moon.webp" alt="Главная страница форума moon" width="1440" height="1000" loading="lazy">
+          <div class="media-caption"><span>moon / форум</span><span>1440 × 1000</span></div>
+        </div>
+
+        <div class="case-text reveal">
+          <p>Форум о Linux, играх, кино, музыке и технике. Регистрация, темы, ответы, лайки, закладки и уведомления. Без фейковых пользователей для вида.</p>
+          <p>Фронтенд — чистые HTML, CSS и JavaScript. Данные — Supabase и PostgreSQL, деплой — GitHub Pages, новости собирает RSS-бот на GitHub Actions. Monokai-палитра и ни одного тяжёлого blur.</p>
+
+          <dl class="facts">
+            <div class="fact"><dt>Роль</dt><dd>Дизайн и разработка</dd></div>
+            <div class="fact"><dt>Стек</dt><dd>JavaScript, Supabase, PostgreSQL</dd></div>
+            <div class="fact"><dt>Хостинг</dt><dd>GitHub Pages</dd></div>
+            <div class="fact"><dt>Лицензия</dt><dd>MIT</dd></div>
+          </dl>
+
+          <div class="links">
+            <a class="btn primary" href="https://monadei.github.io/moon/" target="_blank" rel="noopener">Открыть сайт ↗</a>
+            <a class="btn" href="https://github.com/Monadei/moon" target="_blank" rel="noopener">GitHub ↗</a>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="case wrap" id="scol">
+      <header class="case-head reveal">
+        <span class="case-num">04</span>
+        <div>
+          <h2>Scol</h2>
+          <p class="case-sub">Офлайн-заметки со связями и графом</p>
+        </div>
+        <span class="case-year">2026</span>
+      </header>
+
+      <div class="case-body">
+        <div class="case-media reveal">
+          <div class="poster poster-scol">
+            <svg viewBox="0 0 520 320" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Схема связей между заметками">
+              <defs>
+                <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+                  <path d="M20 0H0V20" fill="none" stroke="#1e1d1a" stroke-width="1"/>
+                </pattern>
+              </defs>
+              <rect width="520" height="320" fill="#0b0b0a"/>
+              <rect width="520" height="320" fill="url(#grid)"/>
+              <g stroke="#3b3831" stroke-width="1">
+                <line x1="92" y1="108" x2="232" y2="74"/>
+                <line x1="232" y1="74" x2="404" y2="112"/>
+                <line x1="92" y1="108" x2="150" y2="218"/>
+                <line x1="150" y1="218" x2="330" y2="236"/>
+                <line x1="232" y1="74" x2="330" y2="236"/>
+                <line x1="404" y1="112" x2="330" y2="236"/>
+                <line x1="232" y1="74" x2="150" y2="218"/>
+              </g>
+              <circle cx="232" cy="74" r="13" fill="none" stroke="#e83b16" stroke-width="1"/>
+              <g fill="#e83b16">
+                <circle cx="92" cy="108" r="5"/>
+                <circle cx="232" cy="74" r="5"/>
+                <circle cx="404" cy="112" r="5"/>
+                <circle cx="150" cy="218" r="5"/>
+                <circle cx="330" cy="236" r="5"/>
+              </g>
+              <g fill="#e8e4da" font-family="Consolas, monospace" font-size="10">
+                <text x="104" y="104">заметки</text>
+                <text x="246" y="70">теги</text>
+                <text x="416" y="108">файлы</text>
+                <text x="162" y="214">[[связи]]</text>
+                <text x="342" y="232">граф</text>
+              </g>
+              <text x="24" y="42" fill="#f4f1ea" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="700" letter-spacing="-1">Scol</text>
+              <text x="24" y="58" fill="#8b877d" font-family="Consolas, monospace" font-size="8" letter-spacing="1.5">ANDROID / NOTES</text>
+            </svg>
+            <div class="poster-bottom"><span>[[связи]] · граф · Markdown</span><span>Android</span></div>
+          </div>
+          <div class="media-caption"><span>Scol / схема связей</span><span>SVG</span></div>
+        </div>
+
+        <div class="case-text reveal">
+          <p>Офлайн-приложение для связанных заметок на Android. Markdown с живым форматированием, ссылки [[в квадратных скобках]], обратные ссылки, граф на Canvas, теги, вложения и полнотекстовый поиск.</p>
+          <p>Всё хранится локально: ни аккаунта, ни сети, ни сервера. Экспорт и импорт — ZIP-архивом через системный диалог.</p>
+
+          <dl class="facts">
+            <div class="fact"><dt>Роль</dt><dd>Дизайн и разработка</dd></div>
+            <div class="fact"><dt>Стек</dt><dd>Kotlin, Jetpack Compose, Room, Hilt</dd></div>
+            <div class="fact"><dt>Платформа</dt><dd>Android 8.0+</dd></div>
+            <div class="fact"><dt>Статус</dt><dd>Локальный проект</dd></div>
+          </dl>
+
+          <div class="links">
+            <a class="btn primary" href="mailto:artemsafronov972@gmail.com?subject=Scol%20demo">Попросить демо →</a>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="case wrap" id="gargantua">
+      <header class="case-head reveal">
+        <span class="case-num">05</span>
+        <div>
+          <h2>Гаргантюа</h2>
+          <p class="case-sub">Чёрная дыра из ASCII-символов</p>
+        </div>
+        <span class="case-year">2026</span>
+      </header>
+
+      <div class="case-body">
+        <div class="case-media reveal">
+          <img src="assets/black-hole.webp" alt="Чёрная дыра, нарисованная ASCII-символами" width="1920" height="1080" loading="lazy">
+          <div class="media-caption"><span>Гаргантюа / кадр</span><span>1920 × 1080</span></div>
+        </div>
+
+        <div class="case-text reveal">
+          <p>Живые обои для Windows: чёрная дыра в духе «Интерстеллара», целиком нарисованная ASCII-символами. Один HTML-файл, без интернета и внешних библиотек.</p>
+          <p>Внутри — WebGL, рейтрейсинг Шварцшильдовой чёрной дыры, аккреционный диск, гравитационное линзирование и звёздный фон. Сцена рендерится в половинном разрешении, ASCII-сетка — в полном; качество подстраивается под FPS.</p>
+
+          <dl class="facts">
+            <div class="fact"><dt>Роль</dt><dd>Идея и разработка</dd></div>
+            <div class="fact"><dt>Стек</dt><dd>WebGL, JavaScript, GLSL</dd></div>
+            <div class="fact"><dt>Формат</dt><dd>Один HTML-файл</dd></div>
+            <div class="fact"><dt>Запуск</dt><dd>Браузер, Lively, Wallpaper Engine</dd></div>
+          </dl>
+
+          <div class="links">
+            <a class="btn primary" href="demo/black-hole.html" target="_blank" rel="noopener">Открыть демо ↗</a>
+            <a class="btn" href="demo/black-hole.html" download="black-hole.html">Скачать HTML ↓</a>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="case wrap" id="remont">
+      <header class="case-head reveal">
+        <span class="case-num">06</span>
+        <div>
+          <h2>Мастерская</h2>
+          <p class="case-sub">Лендинг ремонта обуви в Пензе</p>
+        </div>
+        <span class="case-year">2026</span>
+      </header>
+
+      <div class="case-body">
+        <div class="case-media reveal">
+          <img src="assets/remont.webp" alt="Главная страница лендинга мастерской обуви" width="1440" height="1000" loading="lazy">
+          <div class="media-caption"><span>Мастерская / главная</span><span>1440 × 1000</span></div>
+        </div>
+
+        <div class="case-text reveal">
+          <p>Лендинг мастерской по ремонту и реставрации обуви в Пензе. Услуги, цены, отзывы, контакты и запись — всё на одной странице.</p>
+          <p>Тёмный моноширинный интерфейс, который не выглядит как шаблон. Форма заявки уходит в Supabase, сайт собирается без фреймворков.</p>
+
+          <dl class="facts">
+            <div class="fact"><dt>Роль</dt><dd>Дизайн и разработка</dd></div>
+            <div class="fact"><dt>Стек</dt><dd>HTML, CSS, JavaScript, Supabase</dd></div>
+            <div class="fact"><dt>Проект</dt><dd>Заказной</dd></div>
+            <div class="fact"><dt>Год</dt><dd>2026</dd></div>
+          </dl>
+
+          <div class="links">
+            <a class="btn primary" href="https://github.com/Monadei/Remont-Obuvi" target="_blank" rel="noopener">GitHub ↗</a>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <section class="section contact contact-simple" id="contact">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="idx">07</span>
+          <h2>Контакты</h2>
+          <span class="note">Без формы</span>
+        </div>
+
+        <div class="contact-main reveal">
+          <h3>Есть идея или вопрос?</h3>
+          <a class="contact-email" href="mailto:artemsafronov972@gmail.com">artemsafronov972@gmail.com</a>
+          <div class="contact-links-row">
+            <a href="https://github.com/Monadei" target="_blank" rel="noopener">GitHub ↗</a>
+            <a href="mailto:artemsafronov972@gmail.com">Почта →</a>
+            <a href="index.html#contact">Главная →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <span>© <span data-year>2026</span> Артемий Сафронов</span>
+      <span>Сделано вручную. Без конструкторов.</span>
+      <a href="#top">Наверх ↑</a>
+    </div>
+    <div class="wrap footer-fine">
+      <span>* Сайт свёрстан вручную. Без трекеров и cookie.</span>
+      <span>HTML · CSS · JS</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
