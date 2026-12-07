@@ -14,6 +14,8 @@ monadei-site/
 ├── assets/             — аватар, скриншоты WebP, логотип, OG-картинка
 ├── demo/
 │   └── black-hole.html — автономное демо Гаргантюа (WebGL + ASCII)
+├── robots.txt          — разрешает индексацию и указывает sitemap
+├── sitemap.xml         — карта сайта для поисковиков
 ├── .nojekyll           — отключает обработку Jekyll на GitHub Pages
 └── README.md
 ```
